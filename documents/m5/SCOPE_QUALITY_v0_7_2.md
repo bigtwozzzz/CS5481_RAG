@@ -1,5 +1,7 @@
 # M5 scope quality update v0.7.2
 
+> 历史版本记录：下文保留交付时的接口、测试数量和限制。当前跨平台入口、学校网关及实验完成状态见 [M5 当前说明](../../M5_README_FIRST.md)；开发集和保留集结果见 [M6](../m6/M6.md)。旧版的“预算/修复/评估未完成”不再作为当前状态。
+
 The live passport-number refusal included unrelated missing-person counts in its gap explanation. The generator and reviewer now explicitly apply support and relevance rules to every clause of missing_information, including refusals with no claims. This is prompt hardening, not a deterministic semantic guarantee.
 
 No schema or CLI changes. The existing missing_information_accurate flag still controls the scope gate. A failed scope check uses the existing one shared repair, with unchanged evidence and at most four total API calls. A second failure blocks answer display. Both prompt versions are recorded as v0.7.2. Historical runs are not reclassified or edited.

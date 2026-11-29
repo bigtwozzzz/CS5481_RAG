@@ -1,5 +1,7 @@
 # Live-entry BM25 initialization fix v0.7.1
 
+> 历史版本记录：下文保留交付时的接口、测试数量和限制。当前跨平台入口、学校网关及实验完成状态见 [M5 当前说明](../../M5_README_FIRST.md)；开发集和保留集结果见 [M6](../m6/M6.md)。旧版的“预算/修复/评估未完成”不再作为当前状态。
+
 The first user run of v0.7 reached the existing model and collection checks but failed in Hybrid retrieval with `BM25_NOT_READY`: `Call build_bm25() before lexical or hybrid retrieval`. The notebook integration-check cell had previously prepared BM25, but a fresh CLI worker had not. This was an initialization omission in the new entry, not a dependency or data installation failure.
 
 The worker now calls the existing `Workshop.build_bm25()` before BM25 or Hybrid retrieval. This builds missing A/B/C in-memory lexical indices and reuses existing ones. Dense-only retrieval does not build BM25. No retrieval, ranking or packing algorithm is replaced. If M4 returns an error, its original code and message are also printed by the worker.
