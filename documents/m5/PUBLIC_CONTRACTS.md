@@ -1,5 +1,7 @@
 # M5 public contracts v0.6
 
+> 状态更新（2026-11-29）：本文契约仍用于结果核验。文末交付时待办中的批量入口、事件划分题集、修复记录、配置冻结和 M6 报告已有实现与运行记录，见 [当前入口](../../M5_README_FIRST.md)。独立人工语义验收和已核对的费用仍未完成。
+
 This additive delivery exports and validates saved M5 v0.5 pipeline records. It does not call an API, rerun retrieval, change prompts, or modify the original records. It does not yet insert these JSON Schemas into the live generation entry point. Integration with a unified live/batch entry point remains future work.
 
 ## Quick start

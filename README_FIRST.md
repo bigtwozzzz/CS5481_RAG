@@ -1,5 +1,7 @@
 # M4 retrieval delivery
 
+> 历史 M4 交付说明：本文数字和待办属于当时的 M4 版本。当前 M5/M6 已有生成与评估记录，请从 [当前入口](M5_README_FIRST.md) 阅读；本文件保留用于复现早期 M4 实验。
+
 This delivery contains the implemented Dense, BM25 and RRF hybrid retrieval module, reviewed evaluation records, response schemas, source-verifiable examples and actual experiment outputs. It does not implement M5 answer generation.
 
 ## Verified results

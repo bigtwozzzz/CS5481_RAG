@@ -1,5 +1,7 @@
 # A adapter v0.8: versioned packing and batch retrieval
 
+> 历史版本记录：下文保留交付时的接口、测试数量和限制。当前跨平台入口、学校网关及实验完成状态见 [M5 当前说明](../../M5_README_FIRST.md)；开发集和保留集结果见 [M6](../m6/M6.md)。旧版的“预算/修复/评估未完成”不再作为当前状态。
+
 This additive entry leaves Workshop.pack, the existing live entry, original M4 experiments and M5 generation unchanged. It never calls a generation API. It is not the B batch generation runner or a completed M6 evaluation.
 
 ## Interfaces
