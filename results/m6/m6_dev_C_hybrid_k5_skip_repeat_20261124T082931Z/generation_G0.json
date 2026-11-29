@@ -1,0 +1,45 @@
+{
+  "run_dir": "/Users/yifeng/Desktop/data eng/project/CS5481_RAG/m5_runs/m6_dev_C_hybrid_k5_skip_repeat_20261124T082931Z/G0",
+  "status": "COMPLETED_WITH_ERRORS",
+  "request_count": 15,
+  "saved_predictions": 15,
+  "unfinished_requests": {
+    "numerator": 0,
+    "denominator": 15,
+    "text": "0/15"
+  },
+  "status_counts": {
+    "ERROR": 15
+  },
+  "error_requests": {
+    "numerator": 15,
+    "denominator": 15,
+    "text": "15/15"
+  },
+  "ledger_verified": true,
+  "ledger_problems": [],
+  "verified_subtotal": null,
+  "api_calls": 5,
+  "repairs_used": 0,
+  "tokens": {
+    "input_tokens": null,
+    "output_tokens": null
+  },
+  "token_usage_complete": false,
+  "call_latency_ms": {
+    "n": 5,
+    "p50": 30008.9,
+    "p95": 30014.8,
+    "mean": 30010.4
+  },
+  "total_cost": null,
+  "cost_known": false,
+  "billing_reason": "pricing_not_configured",
+  "missing_or_unknown_calls": [
+    1,
+    2,
+    3,
+    4,
+    5
+  ]
+}

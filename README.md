@@ -1,5 +1,7 @@
 # CS5481 News RAG
 
+当前项目包含 M1–M6 和本地 Demo。运行入口见 [M5 当前说明](M5_README_FIRST.md)，检索结果见 [M6 数据集与评估](documents/m6/M6.md)，评估记录见 [M6](documents/m6/M6.md)，最新展示与评分来源见 [完整指标报告](results/m6/full_metrics_report_20261124/README.md)。
+
 ## macOS 本地检索（已配置）
 
 本机使用项目内 `.venv` 的 Python 3.11 和 `requirements-m4.txt` 锁定依赖。
@@ -24,9 +26,9 @@ M3 数据已校验并放在 `.local-m4/m3_data/`，查询使用独立数据库�
 最新完整响应与选中的上下文分别保存在 `.local-m4/last_response.json` 和
 `.local-m4/last_context.json`；`--check` 另保存 `.local-m4/local_checks.json`，
 核验三种检索模式、语言/栏目过滤、引用原文和错误参数。
-日期索引未启用，当前功能仅检索证据，不生成答案。
+日期索引未启用；`run_retrieval.py` 只检索证据，生成入口为 `scripts.m5_generation.b_cli`。
 
-当前已完成 M1 新闻数据采集和 M2 Chunking，并提供 M3 embedding 与持久化向量库构建模块。各阶段通过 `documents/interfaces/接口文档.md` 中的数据契约衔接。
+当前包含 M1–M3 数据与索引、M4 检索、M5 生成及 M6 评估模块。各阶段通过 `documents/interfaces/接口文档.md` 中的数据契约衔接。
 
 ## 目录
 
@@ -95,7 +97,7 @@ M4 now includes Dense, BM25 and RRF hybrid retrieval with source-verifiable cita
 - [Real Hybrid/C input example for M5](documents/m4/m5_hybrid_C_example.json)
 - [M4 to M5 contract](documents/m4/contract_handoff_v2.md)
 
-On the 24-question science subset, Hybrid/C achieves Hit@5 of 100% and budgeted evidence recall of 95.8% with a 1024 embedding-tokenizer budget. These are retrieval metrics, not answer correctness. The configuration was selected after observing this evaluation; no independent post-selection result is claimed. Unanswerable-question evaluation and M5 generation/refusal evaluation remain outstanding. Large M3 data and model caches are external dependencies, not included in this commit.
+On the 24-question science subset, Hybrid/C achieves Hit@5 of 100% and budgeted evidence recall of 95.8% with a 1024 embedding-tokenizer budget. These are retrieval metrics, not answer correctness. The configuration was selected after observing this evaluation; no independent post-selection result is claimed. This is the historical M4 subset; later answer/refusal and G0/G1/G2 runs are recorded in [M6](documents/m6/M6.md), with scoring provenance in the [current report](results/m6/full_metrics_report_20261124/README.md). Large M3 data and model caches are external dependencies, not included in this commit.
 
 To verify saved artifacts and unit tests without a model download, run `python verify_delivery.py` in the M4 environment. The handoff notebook contains separate cells for real database integration checks and optional experiment reproduction.
 

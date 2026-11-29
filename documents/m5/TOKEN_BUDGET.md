@@ -1,5 +1,7 @@
 # M5 local token budgeting v0.5
 
+> 当前补充：学校网关另用 `configs/m5_budget_cityu_cs5351.json`，经 `b_cli --budget-profile` 显式加载；默认 `deepseek-flash` 配置保留。当前步骤见 [运行说明](../../M5_README_FIRST.md)。
+
 This update adds an official offline tokenizer check before generation, review,
 and either form of repair. It does not call the API, change prompts, or turn
 automatic review into human approval. It supersedes the byte-only budgeting

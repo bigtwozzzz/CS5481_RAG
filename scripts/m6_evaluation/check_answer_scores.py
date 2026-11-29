@@ -116,7 +116,8 @@ def expected_citation(row, label, reason):
     if label in {'ERROR', 'CORRECT_REFUSAL', 'FALSE_REFUSAL', 'INCOMPLETE_REFUSAL', 'NO_HIT'}:
         return {'NOT_APPLICABLE'}
     if label == 'FACTUAL_ERROR':
-        return {'NONE', 'PARTIAL', 'NOT_APPLICABLE'}
+        # FULL means all PRESENT facts are cited; other facts may be contradicted.
+        return {'FULL', 'NONE', 'PARTIAL', 'NOT_APPLICABLE'}
     if label == 'CORRECT':
         return {'NOT_APPLICABLE'} if protocol == 'G0' else {'FULL'}
     if reason == 'CITATION':

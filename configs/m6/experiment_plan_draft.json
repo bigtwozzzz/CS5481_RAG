@@ -46,8 +46,6 @@
     "unanswerable_count": 3,
     "corpus_sha256": "4c622f978805f888767a8559d7c7cd693771567ad1d2c3fc2dd03cc3e7314edb",
     "index_manifests": {
-      "A": ".local-m4/m3_data/data/vector_store/manifests/chunks_a_09ffa2bf18_c6c1836bed.manifest.json",
-      "B": ".local-m4/m3_data/data/vector_store/manifests/chunks_b_4ef08cb904_c6c1836bed.manifest.json",
       "C": ".local-m4/m3_data/data/vector_store/manifests/chunks_c_e9f8efe647_c6c1836bed.manifest.json"
     },
     "embedding_model": "sentence-transformers/all-MiniLM-L6-v2",
@@ -62,9 +60,7 @@
     "release_gate": "Write a freeze record, then run holdout retrieval and generation once."
   },
   "retrieval_control": {
-    "status": "completed_on_dev",
-    "summary": "m5_runs/d_dev_retrieval/summary.json",
-    "live_searches": 135,
+    "status": "fixed_C_evidence_retained",
     "planned_generation_evidence": {
       "path": "m5_runs/d_dev_retrieval/C_hybrid_k5_skip",
       "role": "planned control bundle for the later protocol comparison",
@@ -82,16 +78,18 @@
   },
   "matrix": [
     {
-      "factor": "retrieval",
-      "levels": ["strategy A/B/C", "dense/bm25/hybrid", "k=3/5/10", "legacy_break_v1/skip_continue_dedup_v1"],
-      "population": "dev, 15 questions",
-      "status": "completed",
-      "api_calls": 0
-    },
-    {
       "factor": "protocol",
-      "levels": ["G0", "G1", "G2"],
-      "fixed": ["dev questions", "one evidence bundle", "one model", "one budget profile"],
+      "levels": [
+        "G0",
+        "G1",
+        "G2"
+      ],
+      "fixed": [
+        "dev questions",
+        "one evidence bundle",
+        "one model",
+        "one budget profile"
+      ],
       "status": "driver_ready_generation_not_run",
       "api_calls": 0
     }
